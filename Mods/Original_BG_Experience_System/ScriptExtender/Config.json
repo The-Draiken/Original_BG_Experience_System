@@ -1,0 +1,8 @@
+{
+	"RequiredVersion": 30,
+	"ModTable": "Original_BG_Experience_System_907db9e3-99bf-41c5-8fe1-969c6071b8c9",
+	"FeatureFlags": [
+		"Osiris",
+		"Lua"
+	]
+}

@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="0" revision="9" build="320"/>
+    <region id="ExperienceRewards">
+        <node id="root">
+            <children>
+                <!--
+                    Original_BG_Experience_System's copy of the ExperienceRewards
+                    resource table, taken from apcs_RestSystem, which ported it from
+                    Sandi's XP Redistribution (Robert Sandiford, UUID
+                    b474d5da-4ce5-4063-88d3-626e60750d61). All 22 reward-tier UUIDs
+                    below are copied verbatim, unchanged : NOT regenerated. That
+                    matters: a "new entry" resource only overrides vanilla's live
+                    combat/quest XP table if its UUID matches the tier vanilla
+                    itself already uses (Pack, Combatant, Elite, Miniboss, Boss,
+                    and the 17 quest/story tiers below them). A freshly generated
+                    UUID here would just add an inert, unreferenced resource with
+                    zero effect in game. The five RewardType 0 tiers
+                    (Pack/Combatant/Elite/Miniboss/Boss) are the combat-kill values
+                    the redistribution script treats as its baseline; the RewardType
+                    1/2 tiers are quest and story-beat rewards, used by that script
+                    only to recognize a grant as quest XP, not as a value source
+                    (quest XP is multiplied by 4, then split evenly : see
+                    ExperienceRedistribution.lua). Do not load this together with
+                    apcs_RestSystem, which ships the same table and the same script.
+                -->
+                <node id="ExperienceReward">
+                    <attribute id="Level1" type="uint32" value="2"/>
+                    <attribute id="Level2" type="uint32" value="3"/>
+                    <attribute id="Level3" type="uint32" value="5"/>
+                    <attribute id="Level4" type="uint32" value="10"/>
+                    <attribute id="Level5" type="uint32" value="20"/>
+                    <attribute id="Level6" type="uint32" value="25"/>
+                    <attribute id="Level7" type="uint32" value="30"/>
+                    <attribute id="Level8" type="uint32" value="38"/>
+                    <attribute id="Level9" type="uint32" value="55"/>
+                    <attribute id="Level10" type="uint32" value="68"/>
+                    <attribute id="Level11" type="uint32" value="85"/>
+                    <attribute id="Level12" type="uint32" value="105"/>
+                    <attribute id="LevelSource" type="uint8" value="1"/>
+                    <attribute id="Name" type="FixedString" value="Pack"/>
+                    <attribute id="RewardType" type="uint8" value="0"/>
+                    <attribute id="UUID" type="guid" value="c1d87aaa-7548-44da-b9dd-d17b027a3885"/>
+                </node>
+                <node id="ExperienceReward">
+                    <attribute id="Level1" type="uint32" value="5"/>
+                    <attribute id="Level2" type="uint32" value="8"/>
+                    <attribute id="Level3" type="uint32" value="10"/>
+                    <attribute id="Level4" type="uint32" value="20"/>
+                    <attribute id="Level5" type="uint32" value="38"/>
+                    <attribute id="Level6" type="uint32" value="45"/>
+                    <attribute id="Level7" type="uint32" value="55"/>
+                    <attribute id="Level8" type="uint32" value="70"/>
+                    <attribute id="Level9" type="uint32" value="100"/>
+                    <attribute id="Level10" type="uint32" value="125"/>
+                    <attribute id="Level11" type="uint32" value="160"/>
+                    <attribute id="Level12" type="uint32" value="200"/>
+                    <attribute id="LevelSource" type="uint8" value="1"/>
+                    <attribute id="Name" type="FixedString" value="Combatant"/>
+                    <attribute id="RewardType" type="uint8" value="0"/>
+                    <attribute id="UUID" type="guid" value="810b5510-6748-4c8e-bef0-d990880ed1dd"/>
+                </node>
+                <node id="ExperienceReward">
+                    <attribute id="Level1" type="uint32" value="8"/>
+                    <attribute id="Level2" type="uint32" value="13"/>
+                    <attribute id="Level3" type="uint32" value="20"/>
+                    <attribute id="Level4" type="uint32" value="38"/>
+                    <attribute id="Level5" type="uint32" value="45"/>
+                    <attribute id="Level6" type="uint32" value="75"/>
+                    <attribute id="Level7" type="uint32" value="90"/>
+                    <attribute id="Level8" type="uint32" value="110"/>
+                    <attribute id="Level9" type="uint32" value="158"/>
+                    <attribute id="Level10" type="uint32" value="200"/>
+                    <attribute id="Level11" type="uint32" value="255"/>
+                    <attribute id="Level12" type="uint32" value="320"/>
+                    <attribute id="LevelSource" type="uint8" value="1"/>
+                    <attribute id="Name" type="FixedString" value="Elite"/>
+                    <attribute id="RewardType" type="uint8" value="0"/>
+                    <attribute id="UUID" type="guid" value="4ee02692-eb98-43a6-803f-2da645364568"/>
+                </node>
+                <node id="ExperienceReward">
+                    <attribute id="Level1" type="uint32" value="10"/>
+                    <attribute id="Level2" type="uint32" value="20"/>
+                    <attribute id="Level3" type="uint32" value="25"/>
+                    <attribute id="Level4" type="uint32" value="50"/>
+                    <attribute id="Level5" type="uint32" value="75"/>
+                    <attribute id="Level6" type="uint32" value="115"/>
+                    <attribute id="Level7" type="uint32" value="140"/>
+                    <attribute id="Level8" type="uint32" value="175"/>
+                    <attribute id="Level9" type="uint32" value="250"/>
+                    <attribute id="Level10" type="uint32" value="320"/>
+                    <attribute id="Level11" type="uint32" value="400"/>
+                    <attribute id="Level12" type="uint32" value="500"/>
+                    <attribute id="LevelSource" type="uint8" value="1"/>
+                    <attribute id="Name" type="FixedString" value="Miniboss"/>
+                    <attribute id="RewardType" type="uint8" value="0"/>
+                    <attribute id="UUID" type="guid" value="206b753f-bc3b-46af-98b9-0c711d98c678"/>
+                </node>
+                <node id="ExperienceReward">
+                    <attribute id="Level1" type="uint32" value="15"/>
+                    <attribute id="Level2" type="uint32" value="38"/>
+                    <attribute id="Level3" type="uint32" value="50"/>
+                    <attribute id="Level4" type="uint32" value="75"/>
+                    <attribute id="Level5" type="uint32" value="125"/>
+                    <attribute id="Level6" type="uint32" value="160"/>
+                    <attribute id="Level7" type="uint32" value="200"/>
+                    <attribute id="Level8" type="uint32" value="250"/>
+                    <attribute id="Level9" type="uint32" value="350"/>
+                    <attribute id="Level10" type="uint32" value="438"/>
+                    <attribute id="Level11" type="uint32" value="560"/>
+                    <attribute id="Level12" type="uint32" value="700"/>
+                    <attribute id="LevelSource" type="uint8" value="1"/>
+                    <attribute id="Name" type="FixedString" value="Boss"/>
+                    <attribute id="RewardType" type="uint8" value="0"/>
+                    <attribute id="UUID" type="guid" value="484393d9-eb7b-4b3b-b69b-5fdbfa940403"/>
+                </node>
+                <node id="ExperienceReward">
+                    <attribute id="Level1" type="uint32" value="3"/>
+                    <attribute id="Level2" type="uint32" value="3"/>
+                    <attribute id="Level3" type="uint32" value="3"/>
+                    <attribute id="Level4" type="uint32" value="3"/>
+                    <attribute id="Level5" type="uint32" value="5"/>
+                    <attribute id="Level6" type="uint32" value="5"/>
+                    <attribute id="Level7" type="uint32" value="5"/>
+                    <attribute id="Level8" type="uint32" value="5"/>
+                    <attribute id="Level9" type="uint32" value="5"/>
+                    <attribute id="Level10" type="uint32" value="5"/>
+                    <attribute id="Level11" type="uint32" value="5"/>
+                    <attribute id="Level12" type="uint32" value="5"/>
+                    <attribute id="Name" type="FixedString" value="CombatcloseBooster"/>
+                    <attribute id="RewardType" type="uint8" value="2"/>
+                    <attribute id="UUID" type="guid" value="d28b13b0-e0c0-4b5c-b166-ff17e50322cf"/>
+                </node>
+                <node id="ExperienceReward">
+                    <attribute id="Level1" type="uint32" value="3"/>
+                    <attribute id="Level2" type="uint32" value="5"/>
+                    <attribute id="Level3" type="uint32" value="5"/>
+                    <attribute id="Level4" type="uint32" value="5"/>
+                    <attribute id="Level5" type="uint32" value="10"/>
+                    <attribute id="Level6" type="uint32" value="13"/>
+                    <attribute id="Level7" type="uint32" value="15"/>
+                    <attribute id="Level8" type="uint32" value="18"/>
+                    <attribute id="Level9" type="uint32" value="20"/>
+                    <attribute id="Level10" type="uint32" value="23"/>
+                    <attribute id="Level11" type="uint32" value="25"/>
+                    <attribute id="Level12" type="uint32" value="30"/>
+                    <attribute id="Name" type="FixedString" value="CombatCloseMajor"/>
+                    <attribute id="RewardType" type="uint8" value="2"/>
+                    <attribute id="UUID" type="guid" value="fae81b0d-9561-41c4-b71a-883272cfd3da"/>
+                </node>
+                <node id="ExperienceReward">
+                    <attribute id="Level1" type="uint32" value="8"/>
+                    <attribute id="Level2" type="uint32" value="15"/>
+                    <attribute id="Level3" type="uint32" value="15"/>
+                    <attribute id="Level4" type="uint32" value="15"/>
+                    <attribute id="Level5" type="uint32" value="30"/>
+                    <attribute id="Level6" type="uint32" value="35"/>
+                    <attribute id="Level7" type="uint32" value="40"/>
+                    <attribute id="Level8" type="uint32" value="55"/>
+                    <attribute id="Level9" type="uint32" value="80"/>
+                    <attribute id="Level10" type="uint32" value="100"/>
+                    <attribute id="Level11" type="uint32" value="125"/>
+                    <attribute id="Level12" type="uint32" value="150"/>
+                    <attribute id="Name" type="FixedString" value="CombatcloseMain"/>
+                    <attribute id="RewardType" type="uint8" value="2"/>
+                    <attribute id="UUID" type="guid" value="7aa9ef5d-b431-4a94-85d9-a68d915d3b64"/>
+                </node>
+                <node id="ExperienceReward">
+                    <attribute id="Level1" type="uint32" value="15"/>
+                    <attribute id="Level2" type="uint32" value="25"/>
+                    <attribute id="Level3" type="uint32" value="35"/>
+                    <attribute id="Level4" type="uint32" value="50"/>
+                    <attribute id="Level5" type="uint32" value="100"/>
+                    <attribute id="Level6" type="uint32" value="120"/>
+                    <attribute id="Level7" type="uint32" value="145"/>
+                    <attribute id="Level8" type="uint32" value="180"/>
+                    <attribute id="Level9" type="uint32" value="263"/>
+                    <attribute id="Level10" type="uint32" value="200"/>
+                    <attribute id="Level11" type="uint32" value="250"/>
+                    <attribute id="Level12" type="uint32" value="320"/>
+                    <attribute id="Name" type="FixedString" value="BypassedCombatMedium"/>
+                    <attribute id="RewardType" type="uint8" value="2"/>
+                    <attribute id="UUID" type="guid" value="86b0c895-49cd-4152-9b1e-dc2acd224025"/>
+                </node>
+                <node id="ExperienceReward">
+                    <attribute id="Level1" type="uint32" value="45"/>
+                    <attribute id="Level2" type="uint32" value="60"/>
+                    <attribute id="Level3" type="uint32" value="75"/>
+                    <attribute id="Level4" type="uint32" value="90"/>
+                    <attribute id="Level5" type="uint32" value="150"/>
+                    <attribute id="Level6" type="uint32" value="180"/>
+                    <attribute id="Level7" type="uint32" value="225"/>
+                    <attribute id="Level8" type="uint32" value="285"/>
+                    <attribute id="Level9" type="uint32" value="405"/>
+                    <attribute id="Level10" type="uint32" value="510"/>
+                    <attribute id="Level11" type="uint32" value="660"/>
+                    <attribute id="Level12" type="uint32" value="825"/>
+                    <attribute id="Name" type="FixedString" value="BackgroundGoal"/>
+                    <attribute id="RewardType" type="uint8" value="2"/>
+                    <attribute id="UUID" type="guid" value="90f636c0-2d85-46d8-9760-30b57c664f4b"/>
+                </node>
+                <node id="ExperienceReward">
+                    <attribute id="Level1" type="uint32" value="8"/>
+                    <attribute id="Level2" type="uint32" value="15"/>
+                    <attribute id="Level3" type="uint32" value="45"/>
+                    <attribute id="Level4" type="uint32" value="60"/>
+                    <attribute id="Level5" type="uint32" value="120"/>
+                    <attribute id="Level6" type="uint32" value="143"/>
+                    <attribute id="Level7" type="uint32" value="173"/>
+                    <attribute id="Level8" type="uint32" value="225"/>
+                    <attribute id="Level9" type="uint32" value="315"/>
+                    <attribute id="Level10" type="uint32" value="390"/>
+                    <attribute id="Level11" type="uint32" value="495"/>
+                    <attribute id="Level12" type="uint32" value="630"/>
+                    <attribute id="Name" type="FixedString" value="Small"/>
+                    <attribute id="RewardType" type="uint8" value="1"/>
+                    <attribute id="UUID" type="guid" value="4c4c1c60-3362-4e84-84ad-ae1a140b17ee"/>
+                </node>
+                <node id="ExperienceReward">
+                    <attribute id="Level1" type="uint32" value="15"/>
+                    <attribute id="Level2" type="uint32" value="30"/>
+                    <attribute id="Level3" type="uint32" value="90"/>
+                    <attribute id="Level4" type="uint32" value="113"/>
+                    <attribute id="Level5" type="uint32" value="225"/>
+                    <attribute id="Level6" type="uint32" value="270"/>
+                    <attribute id="Level7" type="uint32" value="315"/>
+                    <attribute id="Level8" type="uint32" value="413"/>
+                    <attribute id="Level9" type="uint32" value="600"/>
+                    <attribute id="Level10" type="uint32" value="750"/>
+                    <attribute id="Level11" type="uint32" value="945"/>
+                    <attribute id="Level12" type="uint32" value="1170"/>
+                    <attribute id="Name" type="FixedString" value="Medium"/>
+                    <attribute id="RewardType" type="uint8" value="1"/>
+                    <attribute id="UUID" type="guid" value="be4218ef-3a29-4fbf-911a-255ee71d2b35"/>
+                </node>
+                <node id="ExperienceReward">
+                    <attribute id="Level1" type="uint32" value="23"/>
+                    <attribute id="Level2" type="uint32" value="45"/>
+                    <attribute id="Level3" type="uint32" value="135"/>
+                    <attribute id="Level4" type="uint32" value="180"/>
+                    <attribute id="Level5" type="uint32" value="360"/>
+                    <attribute id="Level6" type="uint32" value="420"/>
+                    <attribute id="Level7" type="uint32" value="450"/>
+                    <attribute id="Level8" type="uint32" value="555"/>
+                    <attribute id="Level9" type="uint32" value="795"/>
+                    <attribute id="Level10" type="uint32" value="990"/>
+                    <attribute id="Level11" type="uint32" value="1275"/>
+                    <attribute id="Level12" type="uint32" value="1500"/>
+                    <attribute id="Name" type="FixedString" value="Big"/>
+                    <attribute id="RewardType" type="uint8" value="1"/>
+                    <attribute id="UUID" type="guid" value="1e2436a8-309e-4c8f-b77a-a6b1e4889fd9"/>
+                </node>
+                <node id="ExperienceReward">
+                    <attribute id="Level1" type="uint32" value="15"/>
+                    <attribute id="Level2" type="uint32" value="30"/>
+                    <attribute id="Level3" type="uint32" value="90"/>
+                    <attribute id="Level4" type="uint32" value="180"/>
+                    <attribute id="Level5" type="uint32" value="360"/>
+                    <attribute id="Level6" type="uint32" value="435"/>
+                    <attribute id="Level7" type="uint32" value="525"/>
+                    <attribute id="Level8" type="uint32" value="675"/>
+                    <attribute id="Level9" type="uint32" value="960"/>
+                    <attribute id="Level10" type="uint32" value="1200"/>
+                    <attribute id="Level11" type="uint32" value="1500"/>
+                    <attribute id="Level12" type="uint32" value="1920"/>
+                    <attribute id="Name" type="FixedString" value="ProgressMain"/>
+                    <attribute id="RewardType" type="uint8" value="2"/>
+                    <attribute id="UUID" type="guid" value="0ccb6004-47e8-4356-9299-2f69fdfcb13d"/>
+                </node>
+                <node id="ExperienceReward">
+                    <attribute id="Level1" type="uint32" value="150"/>
+                    <attribute id="Level2" type="uint32" value="150"/>
+                    <attribute id="Level3" type="uint32" value="225"/>
+                    <attribute id="Level4" type="uint32" value="300"/>
+                    <attribute id="Level5" type="uint32" value="600"/>
+                    <attribute id="Level6" type="uint32" value="720"/>
+                    <attribute id="Level7" type="uint32" value="870"/>
+                    <attribute id="Level8" type="uint32" value="1080"/>
+                    <attribute id="Level9" type="uint32" value="1575"/>
+                    <attribute id="Level10" type="uint32" value="1950"/>
+                    <attribute id="Level11" type="uint32" value="2520"/>
+                    <attribute id="Level12" type="uint32" value="3000"/>
+                    <attribute id="Name" type="FixedString" value="CloseMain"/>
+                    <attribute id="RewardType" type="uint8" value="2"/>
+                    <attribute id="UUID" type="guid" value="572cc0bc-ecf3-4a85-84be-10bdd2d60f3b"/>
+                </node>
+                <node id="ExperienceReward">
+                    <attribute id="Level1" type="uint32" value="8"/>
+                    <attribute id="Level2" type="uint32" value="15"/>
+                    <attribute id="Level3" type="uint32" value="23"/>
+                    <attribute id="Level4" type="uint32" value="38"/>
+                    <attribute id="Level5" type="uint32" value="53"/>
+                    <attribute id="Level6" type="uint32" value="60"/>
+                    <attribute id="Level7" type="uint32" value="75"/>
+                    <attribute id="Level8" type="uint32" value="98"/>
+                    <attribute id="Level9" type="uint32" value="135"/>
+                    <attribute id="Level10" type="uint32" value="165"/>
+                    <attribute id="Level11" type="uint32" value="210"/>
+                    <attribute id="Level12" type="uint32" value="263"/>
+                    <attribute id="Name" type="FixedString" value="CloseBoosterEasy"/>
+                    <attribute id="RewardType" type="uint8" value="2"/>
+                    <attribute id="UUID" type="guid" value="ce7f8aea-6f9a-49b8-a3dd-7fb12d2eb745"/>
+                </node>
+                <node id="ExperienceReward">
+                    <attribute id="Level1" type="uint32" value="8"/>
+                    <attribute id="Level2" type="uint32" value="15"/>
+                    <attribute id="Level3" type="uint32" value="23"/>
+                    <attribute id="Level4" type="uint32" value="30"/>
+                    <attribute id="Level5" type="uint32" value="45"/>
+                    <attribute id="Level6" type="uint32" value="53"/>
+                    <attribute id="Level7" type="uint32" value="68"/>
+                    <attribute id="Level8" type="uint32" value="83"/>
+                    <attribute id="Level9" type="uint32" value="98"/>
+                    <attribute id="Level10" type="uint32" value="113"/>
+                    <attribute id="Level11" type="uint32" value="128"/>
+                    <attribute id="Level12" type="uint32" value="143"/>
+                    <attribute id="Name" type="FixedString" value="ProgressBooster"/>
+                    <attribute id="RewardType" type="uint8" value="2"/>
+                    <attribute id="UUID" type="guid" value="bbac01c1-eddd-416a-837b-317944d09413"/>
+                </node>
+                <node id="ExperienceReward">
+                    <attribute id="Level1" type="uint32" value="8"/>
+                    <attribute id="Level2" type="uint32" value="23"/>
+                    <attribute id="Level3" type="uint32" value="53"/>
+                    <attribute id="Level4" type="uint32" value="75"/>
+                    <attribute id="Level5" type="uint32" value="120"/>
+                    <attribute id="Level6" type="uint32" value="143"/>
+                    <attribute id="Level7" type="uint32" value="173"/>
+                    <attribute id="Level8" type="uint32" value="218"/>
+                    <attribute id="Level9" type="uint32" value="300"/>
+                    <attribute id="Level10" type="uint32" value="375"/>
+                    <attribute id="Level11" type="uint32" value="480"/>
+                    <attribute id="Level12" type="uint32" value="600"/>
+                    <attribute id="Name" type="FixedString" value="CloseBoosterHard"/>
+                    <attribute id="RewardType" type="uint8" value="2"/>
+                    <attribute id="UUID" type="guid" value="67439439-7cba-4077-81e8-3224086fc6f7"/>
+                </node>
+                <node id="ExperienceReward">
+                    <attribute id="Level1" type="uint32" value="8"/>
+                    <attribute id="Level2" type="uint32" value="15"/>
+                    <attribute id="Level3" type="uint32" value="23"/>
+                    <attribute id="Level4" type="uint32" value="30"/>
+                    <attribute id="Level5" type="uint32" value="45"/>
+                    <attribute id="Level6" type="uint32" value="53"/>
+                    <attribute id="Level7" type="uint32" value="68"/>
+                    <attribute id="Level8" type="uint32" value="83"/>
+                    <attribute id="Level9" type="uint32" value="98"/>
+                    <attribute id="Level10" type="uint32" value="113"/>
+                    <attribute id="Level11" type="uint32" value="128"/>
+                    <attribute id="Level12" type="uint32" value="143"/>
+                    <attribute id="Name" type="FixedString" value="ProgressMajor"/>
+                    <attribute id="RewardType" type="uint8" value="2"/>
+                    <attribute id="UUID" type="guid" value="85e62526-1d6d-4efb-8897-c602e530e7bf"/>
+                </node>
+                <node id="ExperienceReward">
+                    <attribute id="Level1" type="uint32" value="30"/>
+                    <attribute id="Level2" type="uint32" value="45"/>
+                    <attribute id="Level3" type="uint32" value="68"/>
+                    <attribute id="Level4" type="uint32" value="90"/>
+                    <attribute id="Level5" type="uint32" value="180"/>
+                    <attribute id="Level6" type="uint32" value="218"/>
+                    <attribute id="Level7" type="uint32" value="263"/>
+                    <attribute id="Level8" type="uint32" value="338"/>
+                    <attribute id="Level9" type="uint32" value="480"/>
+                    <attribute id="Level10" type="uint32" value="600"/>
+                    <attribute id="Level11" type="uint32" value="750"/>
+                    <attribute id="Level12" type="uint32" value="960"/>
+                    <attribute id="Name" type="FixedString" value="CloseMajor"/>
+                    <attribute id="RewardType" type="uint8" value="2"/>
+                    <attribute id="UUID" type="guid" value="436a9e5d-2102-4048-964d-2055a295e73e"/>
+                </node>
+                <node id="ExperienceReward">
+                    <attribute id="Level1" type="uint32" value="15"/>
+                    <attribute id="Level2" type="uint32" value="15"/>
+                    <attribute id="Level3" type="uint32" value="15"/>
+                    <attribute id="Level4" type="uint32" value="15"/>
+                    <attribute id="Level5" type="uint32" value="15"/>
+                    <attribute id="Level6" type="uint32" value="15"/>
+                    <attribute id="Name" type="FixedString" value="RecruitCompanion"/>
+                    <attribute id="RewardType" type="uint8" value="2"/>
+                    <attribute id="UUID" type="guid" value="32b161e3-2f2d-4021-b3da-1ffc058e6e42"/>
+                </node>
+                <node id="ExperienceReward">
+                    <attribute id="Level1" type="uint32" value="15"/>
+                    <attribute id="Level2" type="uint32" value="15"/>
+                    <attribute id="Level3" type="uint32" value="15"/>
+                    <attribute id="Level4" type="uint32" value="15"/>
+                    <attribute id="Level5" type="uint32" value="15"/>
+                    <attribute id="Level6" type="uint32" value="15"/>
+                    <attribute id="Name" type="FixedString" value="RecruitCompanion_Shadowheart"/>
+                    <attribute id="RewardType" type="uint8" value="2"/>
+                    <attribute id="UUID" type="guid" value="1b6300aa-82a9-4acc-beaa-f3c3705680c4"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>
